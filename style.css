@@ -1,0 +1,118 @@
+:root{
+    --pink: #f5a9c9;
+    --bg: #0a0a0a;
+    --shadow:  0 2px 2px rgb(000 / 0.5)
+}
+
+.hero::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width:100%;
+    height: 100%;
+    background-image: url(1.jpg);
+    z-index: -1;
+    filter: brightness();
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+body{
+    font-size: 1.2rem;
+    font-family: 'work sans' , sans-serif;
+    min-height: 2000px;
+}
+
+.hero{
+    position: relative;
+    min-height: 100vh;
+}
+
+.hero h1{
+    color: #362f2f;
+    font-family: 'Sacramento', cursive;
+    font-size: 3rem;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+
+.hero h1, .hero h4, .hero p {
+    text-shadow: var(--shadow);
+}
+
+.hero h4{
+    color: #474446;
+    font-size: 1.6rem;
+    position: fixed;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+
+
+#clock, #countdown {
+  font-family: 'Poppins', sans-serif;
+  color: #ff1493;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(255, 0, 128, 0.3);
+  display: inline-block;
+  position: fixed;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+}
+
+#countdown {
+  color: #ff69b4;
+  font-size: 1.1em;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position: fixed;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+}
+.hero a{
+    color: var(--pink);
+    background-color: beige;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: fixed;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    box-shadow: var(--shadow);
+}
+
+.hero a:hover{
+    background-color: var(--pink);
+    color: beige;
+}
+
+/*media Query */
+/* Laptop */
+@media (max-width: 992px) {
+  html {
+    font-size: 75%;
+  }
+
+}
+ /* tablet */
+ @media (max-width: 768px) {
+     html {
+      font-size: 65%;
+     }
+
+}
+ 
+/* mobile phone */
+@media (max-width:576px) {
+   html {
+      font-size: 60%;
+     }
+
+}
