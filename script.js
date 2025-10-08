@@ -12,9 +12,7 @@ function updateClock() {
 setInterval(updateClock, 1000);
 updateClock();
 
-
 // === HITUNG MUNDUR MENUJU TANGGAL PERNIKAHAN ===
-// Ganti tanggal di bawah sesuai rencana pernikahan kamu
 const weddingDate = new Date("2025-10-25T20:00:00").getTime();
 
 function updateCountdown() {
@@ -34,6 +32,5 @@ function updateCountdown() {
   document.getElementById("countdown").textContent =
     `Menuju Hari Bahagia: ${days} hari ${hours} jam ${minutes} menit ${seconds} detik`;
 }
-
-setInterval(updateCountdown , 1000);
+setInterval(updateCountdown, 1000);
 updateCountdown();
